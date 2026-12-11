@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suprit Somashekaraiah | Odoo & Python Developer</title>
+  <meta name="description" content="Odoo and Python developer in Berlin. 2.5 years building and running Odoo ERP systems, M.Sc. Computer Science student, growing into cybersecurity.">
+  <meta property="og:title" content="Suprit Somashekaraiah | Odoo & Python Developer">
+  <meta property="og:description" content="Odoo ERP systems from the client workshop to the production server.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f766e'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>S</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply the saved theme before the page paints, so there is no flash.
+    try {
+      const t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="nav-inner">
+      <a href="#top" class="logo">Suprit<span>.</span></a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Switch light or dark theme" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Berlin, Germany · Open to Working Student, Internship and Thesis roles</p>
+        <h1>Suprit Somashekaraiah</h1>
+        <p class="role" id="roleLine">Odoo &amp; Python Developer</p>
+        <p class="lead">
+          I build and run Odoo ERP systems in Python, from the first client workshop to the production server.
+          Now completing my M.Sc. in Computer Science in Berlin and growing into cybersecurity.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">See my projects</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          <a href="#" class="btn btn-ghost resume-btn" hidden download>Download CV</a>
+        </div>
+        <ul class="stats" aria-label="Highlights">
+          <li><strong>2.5+ years</strong><span>professional Odoo development</span></li>
+          <li><strong>Odoo 8 to 18</strong><span>versions worked with</span></li>
+          <li><strong>End to end</strong><span>requirements to go-live and support</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container two-col">
+        <div>
+          <h2 class="section-title">About me</h2>
+          <p>
+            I started my career at an Odoo partner in Bengaluru as a trainee and was promoted twice in two years.
+            I owned a full Odoo implementation for a global enterprise: I sat with the client in requirement workshops,
+            walked their warehouses to understand the real process, built the modules, migrated the data and kept the system running in production.
+          </p>
+          <p>
+            I like the whole chain: the business problem, the Python and SQL behind it, and the Linux server it runs on.
+            That last part is what pulled me toward security. During my master's I am building on it with hands-on projects in
+            secure deployment, APIs and machine learning for threat detection.
+          </p>
+        </div>
+        <ul class="facts">
+          <li><span>Based in</span>Berlin, Germany</li>
+          <li><span>Studying</span>M.Sc. Computer Science, IU International University</li>
+          <li><span>Looking for</span>Working Student, Internship or Master Thesis</li>
+          <li><span>Work permit</span>Student residence permit, eligible to work</li>
+          <li><span>Languages</span>English (fluent), German (A1, learning), Kannada, Hindi</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <p class="section-sub">Click a role to see what I did there.</p>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Loaded live from my GitHub, so this list is always current.</p>
+        <div class="chips" id="projectFilters" role="toolbar" aria-label="Filter projects by language"></div>
+        <div class="grid" id="projectGrid" aria-live="polite"></div>
+        <p class="more-link"><a id="githubAll" href="#" target="_blank" rel="noopener">See everything on GitHub &rarr;</a></p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-sub">Pick an area to focus the list.</p>
+        <div class="chips" id="skillFilters" role="toolbar" aria-label="Filter skills by area"></div>
+        <div class="skill-groups" id="skillGroups"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="edu">
+          <div class="edu-item">
+            <h3>M.Sc. Computer Science</h3>
+            <p>IU International University of Applied Sciences, Berlin</p>
+            <span class="date">2025 &ndash; present</span>
+          </div>
+          <div class="edu-item">
+            <h3>B.E. Computer Science and Engineering</h3>
+            <p>Sri Krishna Institute of Technology, Bengaluru</p>
+            <span class="date">2018 &ndash; 2022</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact">
+        <h2 class="section-title">Let's talk</h2>
+        <p>I'm looking for a working student role, an internship or a master thesis in Germany. The fastest way to reach me is email.</p>
+        <div class="contact-row">
+          <a class="btn btn-primary" id="emailLink" href="#">Email me</a>
+          <button class="btn btn-ghost" id="copyEmail" type="button">Copy email</button>
+          <a href="#" class="btn btn-ghost resume-btn" hidden download>Download CV</a>
+        </div>
+        <ul class="socials">
+          <li><a id="linkedinLink" href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a id="githubLink" href="#" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+        <p class="toast" id="toast" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Suprit Somashekaraiah · Built by hand with HTML, CSS and JavaScript · Projects update live from GitHub</p>
+      <a href="#top" class="to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
