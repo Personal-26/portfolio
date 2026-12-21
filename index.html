@@ -3,18 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Suprit Somashekaraiah | Odoo & Python Developer</title>
-  <meta name="description" content="Odoo and Python developer in Berlin. 2.5 years building and running Odoo ERP systems, M.Sc. Computer Science student, growing into cybersecurity.">
-  <meta property="og:title" content="Suprit Somashekaraiah | Odoo & Python Developer">
-  <meta property="og:description" content="Odoo ERP systems from the client workshop to the production server.">
+  <title>Suprit Somashekaraiah | Python Developer, Cloud &amp; Platform Engineering</title>
+  <meta name="description" content="Python developer in Berlin with 2.5+ years of production Odoo experience, now building containerised apps with Docker, GitHub Actions and Azure. Open to working student roles in Cloud, DevOps and Platform Engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://suprit-s.vercel.app/">
+  <meta property="og:title" content="Suprit Somashekaraiah | Python Developer, Cloud &amp; Platform Engineering">
+  <meta property="og:description" content="2.5+ years running Odoo systems in production. Now building and deploying containerised apps on Azure. Open to working student roles in Berlin.">
+  <!-- Add a 1200x630 preview image named og-image.png to this folder, then remove the comment marks:
+  <meta property="og:image" content="https://suprit-s.vercel.app/og-image.png"> -->
+  <link rel="canonical" href="https://suprit-s.vercel.app/">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f766e'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>S</text></svg>">
   <link rel="stylesheet" href="style.css">
   <script>
-    // Apply the saved theme before the page paints, so there is no flash.
-    try {
-      const t = localStorage.getItem('theme');
-      if (t) document.documentElement.setAttribute('data-theme', t);
-    } catch (e) {}
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
   </script>
 </head>
 <body>
@@ -25,10 +26,10 @@
       <a href="#top" class="logo">Suprit<span>.</span></a>
       <nav aria-label="Main">
         <ul class="nav-links" id="navLinks">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
           <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -48,59 +49,23 @@
     <!-- HERO -->
     <section class="hero">
       <div class="container">
-        <p class="eyebrow">Berlin, Germany · Open to Working Student, Internship and Thesis roles</p>
+        <p class="eyebrow">Berlin, Germany · Open to Working Student roles in Cloud, DevOps and Platform Engineering</p>
         <h1>Suprit Somashekaraiah</h1>
-        <p class="role" id="roleLine">Odoo &amp; Python Developer</p>
+        <p class="role">Python Developer moving into Cloud &amp; Platform Engineering</p>
         <p class="lead">
-          I build and run Odoo ERP systems in Python, from the first client workshop to the production server.
-          Now completing my M.Sc. in Computer Science in Berlin and growing into cybersecurity.
+          I ran Odoo ERP systems in production for 2.5+ years. Now I build and deploy containerised apps
+          on Azure while completing my M.Sc. in Computer Science in Berlin.
         </p>
         <div class="hero-buttons">
           <a href="#projects" class="btn btn-primary">See my projects</a>
-          <a href="#contact" class="btn btn-ghost">Get in touch</a>
-          <!-- <a href="#" class="btn btn-ghost resume-btn" hidden download data-goatcounter-click="cv-download-top">Download CV</a> -->
-          <a href="#" class="btn btn-ghost resume-btn" hidden download data-goatcounter-click="cv-download-contact">Download CV</a>
+          <a href="mailto:mail.me.suprit@gmail.com" class="btn btn-ghost email-link">Email me</a>
+          <a href="Suprit-Somashekaraiah-CV.pdf" class="btn btn-ghost resume-btn" hidden download data-goatcounter-click="cv-download-hero">Download CV</a>
         </div>
         <ul class="stats" aria-label="Highlights">
-          <li><strong>2.5+ years</strong><span>professional Odoo development</span></li>
-          <li><strong>Odoo 8 to 18</strong><span>versions worked with</span></li>
-          <li><strong>End to end</strong><span>requirements to go-live and support</span></li>
+          <li><strong>2.5+ years</strong><span>Odoo and Python in production</span></li>
+          <li><strong>Live on Azure</strong><span>Docker, CI/CD and HTTPS</span></li>
+          <li><strong>Odoo 11 to 18</strong><span>requirements to go-live and support</span></li>
         </ul>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="section">
-      <div class="container two-col">
-        <div>
-          <h2 class="section-title">About me</h2>
-          <p>
-            I started my career at an Odoo partner in Bengaluru as a trainee and was promoted twice in two years.
-            I owned a full Odoo implementation for a global enterprise: I sat with the client in requirement workshops,
-            walked their warehouses to understand the real process, built the modules, migrated the data and kept the system running in production.
-          </p>
-          <p>
-            I like the whole chain: the business problem, the Python and SQL behind it, and the Linux server it runs on.
-            That last part is what pulled me toward security. During my master's I am building on it with hands-on projects in
-            secure deployment, APIs and machine learning for threat detection.
-          </p>
-        </div>
-        <ul class="facts">
-          <li><span>Based in</span>Berlin, Germany</li>
-          <li><span>Studying</span>M.Sc. Computer Science, IU International University</li>
-          <li><span>Looking for</span>Working Student, Internship or Master Thesis</li>
-          <li><span>Work permit</span>Student residence permit, eligible to work</li>
-          <li><span>Languages</span>English (fluent), German (A1, learning), Kannada, Hindi</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section section-alt">
-      <div class="container">
-        <h2 class="section-title">Experience</h2>
-        <p class="section-sub">Click a role to see what I did there.</p>
-        <ol class="timeline" id="timeline"></ol>
       </div>
     </section>
 
@@ -108,55 +73,224 @@
     <section id="projects" class="section">
       <div class="container">
         <h2 class="section-title">Projects</h2>
-        <p class="section-sub">Loaded live from my GitHub, so this list is always current.</p>
-        <div class="chips" id="projectFilters" role="toolbar" aria-label="Filter projects by language"></div>
-        <div class="grid" id="projectGrid" aria-live="polite"></div>
-        <p class="more-link"><a id="githubAll" href="#" target="_blank" rel="noopener">See everything on GitHub &rarr;</a></p>
+        <p class="section-sub">Built on my own. Open a project for the details.</p>
+        <div class="acc">
+          <details name="project" class="item">
+            <summary>
+              <span class="item-main">
+                <span class="item-title">EduFinance <span class="badge-featured">Live on Azure</span></span>
+                <span class="item-line">Money planner for international students, deployed on an Azure VM with Docker, GitHub Actions and HTTPS</span>
+                <span class="tags"><span class="tag">Flask</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Azure</span></span>
+              </span>
+              <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="item-body">
+              <ul>
+                <li><b>Problem:</b> international students manage money in two currencies, from education loans at home to rent and part-time pay abroad.</li>
+                <li><b>What I built:</b> multi-currency wallets, remittances, a monthly plan, a loan planner, runway alerts, reports and a dashboard.</li>
+                <li><b>Backend and data:</b> Flask with SQLAlchemy and Alembic migrations on PostgreSQL 16; React 19 with Vite on the front end.</li>
+                <li><b>Delivery:</b> one Docker Compose command starts the stack with a health check; GitHub Actions runs pytest, ruff and the front-end build on every push.</li>
+                <li><b>Deployment:</b> runs on an Azure VM, with Caddy providing HTTPS.</li>
+                <li><b>Privacy:</b> users can export all their data or delete their account.</li>
+              </ul>
+              <p class="links"><a href="https://github.com/Suprit-S/edufinance" target="_blank" rel="noopener">Code ↗</a><a href="https://edufinance-suprit.swedencentral.cloudapp.azure.com" target="_blank" rel="noopener">Live app ↗</a></p>
+            </div>
+          </details>
+
+          <details name="project" class="item">
+            <summary>
+              <span class="item-main">
+                <span class="item-title">Retail Realtime Backend</span>
+                <span class="item-line">Streams about 1 million retail records through Kafka and Spark into PostgreSQL, with a live Grafana dashboard</span>
+                <span class="tags"><span class="tag">Kafka</span><span class="tag">Spark</span><span class="tag">PostgreSQL</span><span class="tag">Grafana</span><span class="tag">Docker Compose</span></span>
+              </span>
+              <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="item-body">
+              <ul>
+                <li><b>Problem:</b> turn a stream of checkout events into revenue figures that update live.</li>
+                <li><b>What I built:</b> a Python producer replays the UCI Online Retail II dataset (1,067,371 rows) into Kafka; Spark Structured Streaming cleans it and builds 5-minute revenue windows.</li>
+                <li><b>Operations:</b> every service runs in its own container, with health checks for start-up order, restart policies and ports bound to localhost.</li>
+                <li><b>Monitoring:</b> the Grafana dashboard is provisioned as code.</li>
+              </ul>
+              <p class="links"><a href="https://github.com/Suprit-S/retail-realtime-backend" target="_blank" rel="noopener">Code ↗</a></p>
+            </div>
+          </details>
+
+          <details name="project" class="item">
+            <summary>
+              <span class="item-main">
+                <span class="item-title">Unified Phishing Detection</span>
+                <span class="item-line">One machine learning model that detects phishing in emails, SMS and URLs</span>
+                <span class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">NLP</span></span>
+              </span>
+              <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="item-body">
+              <ul>
+                <li><b>What I built:</b> a Random Forest pipeline with TF-IDF features, trained on three public datasets.</li>
+                <li><b>Detail:</b> the text cleaning keeps signals such as <code>!</code>, <code>$</code> and <code>%</code>, which standard cleaners remove.</li>
+                <li><b>Use:</b> a command-line tool to train, test and check single messages.</li>
+              </ul>
+              <p class="links"><a href="https://github.com/Suprit-S/unified-phishing-detection" target="_blank" rel="noopener">Code ↗</a></p>
+            </div>
+          </details>
+
+          <details name="project" class="item item-more">
+            <summary>
+              <span class="item-main">
+                <span class="item-title">More on GitHub</span>
+                <span class="item-line">Other repositories, loaded live from GitHub</span>
+              </span>
+              <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <div class="item-body">
+              <ul class="repo-list" id="repoList"><li><a href="https://github.com/Suprit-S?tab=repositories" target="_blank" rel="noopener">See all repositories on GitHub ↗</a></li></ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <p class="section-sub">Open a role for the details.</p>
+        <div class="acc">
+          <details name="job" class="item">
+            <summary>
+              <span class="item-main">
+                <span class="item-title">Odoo Developer</span>
+                <span class="item-co">byteeIT India · Pune (remote)</span>
+                <span class="item-line">Developed and customised Odoo modules for client ERP projects</span>
+              </span>
+              <span class="item-meta"><span class="date">Dec 2024 – Mar 2025</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+            </summary>
+            <div class="item-body">
+              <ul>
+                <li>Developed and customised Odoo modules for client ERP projects in the ERP department.</li>
+                <li>Left to begin my M.Sc. in Computer Science in Germany.</li>
+              </ul>
+              <div class="tags"><span class="tag">Odoo</span><span class="tag">Python</span><span class="tag">PostgreSQL</span></div>
+            </div>
+          </details>
+
+          <details name="job" class="item">
+            <summary>
+              <span class="item-main">
+                <span class="item-title">Odoo Developer</span>
+                <span class="item-co">Loyal IT Solutions · Thrissur, India (remote)</span>
+                <span class="item-line">Migrated Odoo modules across versions 13 to 17 and integrated third-party systems</span>
+              </span>
+              <span class="item-meta"><span class="date">Jun 2024 – Oct 2024</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+            </summary>
+            <div class="item-body">
+              <ul>
+                <li>Developed, customised and migrated Odoo modules across versions 13 to 17, including controllers and backend automation.</li>
+                <li>Integrated third-party systems with Odoo through REST APIs.</li>
+              </ul>
+              <div class="tags"><span class="tag">Odoo 13–17</span><span class="tag">Migrations</span><span class="tag">REST APIs</span></div>
+            </div>
+          </details>
+
+          <details name="job" class="item">
+            <summary>
+              <span class="item-main">
+                <span class="item-title">Software Engineer</span>
+                <span class="item-co">Prime Minds Consulting · Bengaluru, India</span>
+                <span class="item-line">Owned an Odoo implementation for a global enterprise and ran it in production on AWS; promoted twice</span>
+              </span>
+              <span class="item-meta"><span class="date">May 2022 – Apr 2024</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+            </summary>
+            <div class="item-body">
+              <p class="progression"><span class="step">Trainee</span><span class="arrow" aria-hidden="true">→</span><span class="step">Junior Software Engineer</span><span class="arrow" aria-hidden="true">→</span><span class="step">Software Engineer</span></p>
+              <ul>
+                <li>Owned an end-to-end Odoo implementation for a global employee-rewards enterprise (supply chain, warehouse, finance), from requirements to go-live and support. Received written appreciation from the client.</li>
+                <li>Deployed and maintained production on AWS, Ubuntu and Odoo.sh with Nginx, SSL/TLS, SSH and backups; designed access rights and record rules per company and user group.</li>
+                <li>Ran requirement meetings with the client on-site and online, and visited warehouses to turn physical processes into Odoo workflows.</li>
+                <li>Integrated a banking API into Odoo to automate bank reconciliation.</li>
+                <li>Sped up version and database migrations by generating SQL dynamically in Python.</li>
+                <li>Built dynamic Excel and PDF reports, scheduled actions, server and client actions, and custom widgets.</li>
+                <li>Delivered multi-company projects for EV/mobility and finance clients.</li>
+                <li>Worked in Scrum sprints and trained junior developers in Python, XML and Odoo.</li>
+              </ul>
+              <div class="tags"><span class="tag">Odoo</span><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">AWS</span><span class="tag">Nginx</span><span class="tag">Scrum</span></div>
+            </div>
+          </details>
+        </div>
       </div>
     </section>
 
     <!-- SKILLS -->
-    <section id="skills" class="section section-alt">
+    <section id="skills" class="section">
       <div class="container">
         <h2 class="section-title">Skills</h2>
-        <p class="section-sub">Pick an area to focus the list.</p>
-        <div class="chips" id="skillFilters" role="toolbar" aria-label="Filter skills by area"></div>
-        <div class="skill-groups" id="skillGroups"></div>
+        <div class="skill-list top-skills" aria-label="Main skills">
+          <span class="skill">Python</span><span class="skill">Linux</span><span class="skill">Docker</span><span class="skill">Azure</span>
+          <span class="skill">GitHub Actions</span><span class="skill">PostgreSQL</span><span class="skill">Nginx</span><span class="skill">AWS</span>
+        </div>
+        <details class="item all-skills">
+          <summary>
+            <span class="item-main"><span class="item-title">All skills by area</span></span>
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="item-body skill-areas">
+            <div><h3>Cloud &amp; operations</h3><p>Linux / Ubuntu, Nginx, SSL/TLS, SSH, SFTP, backups, Docker, Docker Compose, GitHub Actions, Azure, AWS, Odoo.sh, Grafana, Git</p></div>
+            <div><h3>Languages &amp; data</h3><p>Python, SQL, PostgreSQL, MySQL, JavaScript, XML, JSON, Kafka, Spark, pandas, NumPy, scikit-learn</p></div>
+            <div><h3>Web &amp; APIs</h3><p>Flask, React, REST APIs, bank API integration, pytest, HTML, CSS, Bootstrap</p></div>
+            <div><h3>Odoo &amp; ERP</h3><p>Odoo 11–18, module development, ORM, XML views, QWeb and Excel reports, OWL widgets, controllers, access rights and record rules, multi-company, version and data migration</p></div>
+            <div><h3>Security</h3><p>Role-based access control, server hardening, HTTPS, secrets in environment files, ML phishing detection</p></div>
+            <div><h3>Ways of working</h3><p>Scrum, client requirement workshops, mentoring junior developers, technical support</p></div>
+          </div>
+        </details>
       </div>
     </section>
 
-    <!-- EDUCATION -->
-    <section id="education" class="section">
-      <div class="container">
-        <h2 class="section-title">Education</h2>
-        <div class="edu">
-          <div class="edu-item">
-            <h3>M.Sc. Computer Science</h3>
-            <p>IU International University of Applied Sciences, Berlin</p>
-            <span class="date">2025 &ndash; present</span>
-          </div>
-          <div class="edu-item">
-            <h3>B.E. Computer Science and Engineering</h3>
-            <p>Sri Krishna Institute of Technology, Bengaluru</p>
-            <span class="date">2018 &ndash; 2022</span>
-          </div>
+    <!-- ABOUT + EDUCATION -->
+    <section id="about" class="section section-alt">
+      <div class="container two-col">
+        <div>
+          <h2 class="section-title">About me</h2>
+          <p>
+            I like the whole chain: the business problem, the Python and SQL behind it, and the server it runs on.
+            That last part is where I am growing, with containers, CI/CD and cloud deployment.
+          </p>
+          <details class="item more-text">
+            <summary><span class="item-main"><span class="item-title">Read more</span></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <div class="item-body">
+              <p>I started at an Odoo partner in Bengaluru as a trainee and was promoted twice in two years. I owned a full Odoo implementation for a global enterprise: I sat with the client in requirement workshops, walked their warehouses to understand the real process, built the modules, migrated the data and kept the system running in production.</p>
+              <p>During my master's I build my own projects end to end, from code to containers to a live server on Azure, with security in mind from the start.</p>
+            </div>
+          </details>
+          <h3 class="sub-title">Education</h3>
+          <ul class="edu-list">
+            <li><b>M.Sc. Computer Science</b> · IU International University of Applied Sciences, Berlin <span class="date">2025 – present</span></li>
+            <li><b>B.E. Computer Science and Engineering</b> · Sri Krishna Institute of Technology, Bengaluru <span class="date">2018 – 2022</span></li>
+          </ul>
         </div>
+        <ul class="facts">
+          <li><span>Based in</span>Berlin, Germany</li>
+          <li><span>Looking for</span>Working Student in Cloud, DevOps, Platform or IT Operations; internship or master thesis</li>
+          <li><span>Work permit</span>Student residence permit, eligible to work</li>
+          <li><span>Languages</span>English (fluent), German (A1, learning), Kannada, Hindi</li>
+        </ul>
       </div>
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" class="section section-alt">
+    <section id="contact" class="section">
       <div class="container contact">
         <h2 class="section-title">Let's talk</h2>
-        <p>I'm looking for a working student role, an internship or a master thesis in Germany. The fastest way to reach me is email.</p>
+        <p>I'm looking for a working student role in cloud, DevOps or platform engineering in Germany. Email is the fastest way to reach me.</p>
         <div class="contact-row">
-          <a class="btn btn-primary" id="emailLink" href="#">Email me</a>
+          <a class="btn btn-primary email-link" href="mailto:mail.me.suprit@gmail.com">Email me</a>
           <button class="btn btn-ghost" id="copyEmail" type="button">Copy email</button>
-          <a href="#" class="btn btn-ghost resume-btn" hidden download>Download CV</a>
+          <a href="Suprit-Somashekaraiah-CV.pdf" class="btn btn-ghost resume-btn" hidden download data-goatcounter-click="cv-download-contact">Download CV</a>
         </div>
         <ul class="socials">
-          <li><a id="linkedinLink" href="#" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a id="githubLink" href="#" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/suprit-s/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/Suprit-S" target="_blank" rel="noopener">GitHub</a></li>
         </ul>
         <p class="toast" id="toast" role="status" aria-live="polite"></p>
       </div>
@@ -165,13 +299,12 @@
 
   <footer class="footer">
     <div class="container">
-      <p>&copy; <span id="year"></span> Suprit Somashekaraiah · Built by hand with HTML, CSS and JavaScript · Projects update live from GitHub</p>
+      <p>&copy; <span id="year">2026</span> Suprit Somashekaraiah · Built by hand with HTML, CSS and JavaScript<span id="siteUpdatedWrap" hidden> · Last updated <time id="siteUpdated"></time></span></p>
       <a href="#top" class="to-top">Back to top &uarr;</a>
     </div>
   </footer>
 
   <script src="script.js"></script>
-
   <script data-goatcounter="https://personal26.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
