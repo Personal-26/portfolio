@@ -22,8 +22,9 @@ const CONFIG = {
   lastUpdated: {
     mode: 'auto',
     // mode: 'manual',
+    owner: 'Personal-26',
     repo: 'portfolio',   // your portfolio repository name on GitHub
-    // manualDate: '2026-12-21',      // YYYY-MM-DD; also used if 'auto' fails
+    // manualDate: '2026-12-26',      // YYYY-MM-DD; also used if 'auto' fails
   },
 };
 
