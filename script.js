@@ -125,3 +125,4 @@ fetch(`https://api.github.com/repos/${owner || CONFIG.githubUser}/${repo}/commit
     .then(([c]) => show(c.commit.committer.date))
     .catch(() => { if (manualDate) show(manualDate); });
 })();
+<script data-goatcounter="https://personal26.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
