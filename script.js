@@ -23,7 +23,7 @@ const CONFIG = {
     mode: 'auto',
     // mode: 'manual',
     repo: 'portfolio',   // your portfolio repository name on GitHub
-    manualDate: '2026-12-21',      // YYYY-MM-DD; also used if 'auto' fails
+    // manualDate: '2026-12-21',      // YYYY-MM-DD; also used if 'auto' fails
   },
 };
 
