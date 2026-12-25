@@ -110,7 +110,7 @@ more.addEventListener('toggle', async () => {
 
 /* ---------- "Last updated" date in the footer ---------- */
 (function showLastUpdated() {
-  const { mode, repo, manualDate } = CONFIG.lastUpdated;
+  const { mode, owner, repo, manualDate } = CONFIG.lastUpdated;
   const wrap = $('#siteUpdatedWrap');
   const t = $('#siteUpdated');
   const show = (iso) => {
@@ -121,8 +121,7 @@ more.addEventListener('toggle', async () => {
     wrap.hidden = false;
   };
   if (mode === 'manual') return show(manualDate);
-  fetch(`https://api.github.com/repos/${CONFIG.githubUser}/${repo}/commits?per_page=1`)
-    .then((r) => (r.ok ? r.json() : Promise.reject()))
+fetch(`https://api.github.com/repos/${owner || CONFIG.githubUser}/${repo}/commits?per_page=1`)    .then((r) => (r.ok ? r.json() : Promise.reject()))
     .then(([c]) => show(c.commit.committer.date))
     .catch(() => { if (manualDate) show(manualDate); });
 })();
